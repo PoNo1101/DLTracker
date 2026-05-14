@@ -1,0 +1,12 @@
+{
+  "files.exclude": {
+    "_deps": true,
+    "CMakeFiles": true,
+    "lib": true,
+    "dltracker_mod_stage": true,
+    "bin": true,
+    "*.cmake": true
+  },
+  "clangd.fallbackFlags": ["-I${workspaceFolder}/dusklight/include"],
+  "git.ignoreLimitWarning": true
+}
